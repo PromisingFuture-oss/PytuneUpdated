@@ -24,3 +24,6 @@ Thumbs.db
 
 # App caches
 assets/cache/
+.venv/
+__pycache__/
+assets/cache/
